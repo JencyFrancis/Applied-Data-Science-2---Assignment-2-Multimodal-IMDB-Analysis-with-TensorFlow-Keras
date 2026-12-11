@@ -4,6 +4,7 @@ This assignment builds and evaluates two deep learning models for classifying fi
 Dataset:
 The dataset is Multimodal_IMDB_dataset.zip, which contains film data from the Internet Movie Database. It includes film posters in JPEG format and text overviews for each film, along with genre labels used as the classification target.
 Important note on the repository: Only the CSV dataset file has been uploaded to the repository. The 7,897 JPEG poster images could not be included due to file size restrictions. To run the full pipeline, the original zip file needs to be downloaded separately and extracted into the working directory before running the notebook.
+https://drive.google.com/drive/folders/1tqWTxvCwxcxOfx2hTHDo0Nn0hCElDGp3
 
 Assignment Structure:
 The work is broken into four successive sections, each building on the last.
